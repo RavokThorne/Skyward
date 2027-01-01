@@ -13,7 +13,10 @@ A third-person flying game about a winged traveler, three floating islands and a
 - **Five graphics presets**, from Performance to Cinematic, with Lumen lighting and optional hardware ray tracing.
 - **Keyboard and mouse or controller**, each with its own sensitivity settings.
 
-## Build and play
+## Download
+Get the Windows zip from the [latest release](https://github.com/RavokThorne/Skyward/releases/latest), extract the whole folder and open `Skyward.exe`. The game isn't signed, so Windows may ask you to confirm with **More info**, then **Run anyway**.
+
+## Build it yourself
 You need 64-bit Windows, [Unreal Engine 5.9](https://www.unrealengine.com/), Visual Studio with the C++ game tools, [Git Bash](https://git-scm.com/) and Python 3.
 
 ```sh

@@ -1,0 +1,11 @@
+/Binaries/
+/Build/
+/Builds/
+/DerivedDataCache/
+/Intermediate/
+/Saved/
+/.vs/
+*.sln
+*.slnx
+*.VC.db
+__pycache__/

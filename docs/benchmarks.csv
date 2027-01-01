@@ -1,0 +1,23 @@
+build,preset,ray_tracing,route,resolution,render_scale_pct,frames,avg_fps,low_1pct_fps,low_01pct_fps,p50_ms,p95_ms,p99_ms,worst_ms,frames_over_16_7ms_pct,stalls_over_33ms,gpu_util_pct,vram_total_peak_mib,gpu_watts,gpu_temp_c
+Skyward,Performance,off,High flight over all islands,3840x2160,100.0,1500,122.4,96.4,93.0,8.1,9.56,10.15,10.76,0.0,0,98,5796,242,76
+Skyward,Performance,off,Low flight among trees,3840x2160,100.0,1500,98.0,85.1,81.7,10.31,11.15,11.55,12.24,0.0,0,99,5861,250,78
+Skyward,Performance,off,Opening view,3840x2160,100.0,1500,95.7,85.3,79.4,10.42,11.09,11.37,12.6,0.0,0,99,5795,250,78
+Skyward,Balanced,off,High flight over all islands,3840x2160,100.0,1500,108.0,83.0,81.4,9.14,11.33,11.85,12.28,0.0,0,99,6348,242,77
+Skyward,Balanced,off,Low flight among trees,3840x2160,100.0,1500,85.5,74.4,69.6,11.98,12.87,13.21,14.38,0.0,0,99,6397,250,78
+Skyward,Balanced,off,Opening view,3840x2160,100.0,1500,82.5,74.3,67.5,12.1,12.74,13.1,14.81,0.0,0,99,6331,250,78
+Skyward,Ultra,off,High flight over all islands,3840x2160,100.0,1500,97.0,76.0,73.8,10.14,12.47,13.0,13.55,0.0,0,99,7044,247,78
+Skyward,Ultra,on,High flight over all islands,3840x2160,100.0,1500,98.5,77.1,75.4,10.03,12.27,12.84,13.26,0.0,0,99,7059,245,78
+Skyward,Ultra,off,Low flight among trees,3840x2160,100.0,1500,76.1,65.9,64.2,13.49,14.5,14.94,15.59,0.0,0,99,7079,250,78
+Skyward,Ultra,on,Low flight among trees,3840x2160,100.0,1500,76.9,66.8,65.1,13.31,14.33,14.76,15.36,0.0,0,99,7104,250,78
+Skyward,Ultra,off,Opening view,3840x2160,100.0,1500,74.0,68.2,63.2,13.51,14.13,14.38,15.83,0.0,0,99,7035,250,78
+Skyward,Extreme,on,High flight over all islands,3840x2160,100.0,1500,67.6,48.5,44.6,14.82,19.65,20.25,22.42,32.73,0,99,7283,242,78
+Skyward,Extreme,on,Low flight among trees,3840x2160,100.0,1500,43.9,37.3,36.0,22.92,24.97,26.29,27.79,100.0,0,99,7349,250,79
+Skyward,Extreme,on,Opening view,3840x2160,100.0,1500,42.8,40.7,37.6,23.38,24.04,24.34,26.61,100.0,0,99,7281,250,78
+Skyward,Cinematic,on,High flight over all islands,3840x2160,100.0,1500,48.3,34.8,34.1,20.57,27.31,28.4,29.32,77.73,0,99,9421,250,79
+Skyward,Cinematic,on,Low flight among trees,3840x2160,100.0,1500,31.9,21.6,19.7,31.64,38.46,43.74,50.78,100.0,421,100,9481,250,79
+Skyward,Cinematic,on,Opening view,3840x2160,100.0,1500,33.4,32.0,29.3,29.97,30.58,30.84,34.08,100.0,1,100,9498,250,78
+before the graphics upgrade,default,none,High flight over all islands (long run),3840x2160,100.0,9600,93.0,79.4,75.5,10.8,12.03,12.39,14.57,0.0,0,100,4442,241,78
+before the graphics upgrade,default,none,High flight over all islands (long run),3840x2160,100.0,9600,91.8,71.2,61.2,10.91,12.28,13.21,17.45,0.04,0,100,4922,238,76
+Skyward,Ultra,off,High flight over all islands (long run),3840x2160,100.0,9600,96.3,74.9,73.1,10.25,12.77,13.15,13.89,0.0,0,99,7031,250,78
+before the graphics upgrade,default,none,High flight over all islands (long run),3840x2160,100.0,9600,92.9,80.0,77.0,10.81,12.02,12.38,14.12,0.0,0,100,4442,241,78
+Skyward,Ultra,off,High flight over all islands (long run),3840x2160,100.0,9600,96.2,74.9,72.5,10.23,12.78,13.18,15.23,0.0,0,99,7029,250,78

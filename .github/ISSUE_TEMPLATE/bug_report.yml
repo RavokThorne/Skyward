@@ -1,0 +1,35 @@
+name: Bug report
+description: Something in the game or its tools doesn't work
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Include what you expected instead. Screenshots help.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can it be repeated?
+      placeholder: |
+        1. Start the Sanctuary Circuit mission
+        2. Dash through the first ring
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      placeholder: 1.0.0
+    validations:
+      required: true
+  - type: input
+    id: pc
+    attributes:
+      label: Graphics card and Windows version
+      placeholder: RTX 5070, Windows 11
+  - type: dropdown
+    id: preset
+    attributes:
+      label: Graphics preset
+      options: [Performance, Balanced, Ultra, Extreme, Cinematic, Not sure]

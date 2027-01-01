@@ -1,5 +1,10 @@
 # Skyward
 
+[![Latest release](https://img.shields.io/github/v/release/RavokThorne/Skyward?label=release&color=f28c28)](https://github.com/RavokThorne/Skyward/releases/latest)
+[![MIT License](https://img.shields.io/badge/license-MIT-4b4a7a)](LICENSE)
+![Unreal Engine 5.9](https://img.shields.io/badge/Unreal%20Engine-5.9-4b4a7a)
+![Windows](https://img.shields.io/badge/platform-Windows-4b4a7a)
+
 A third-person flying game about a winged traveler, three floating islands and a missing sunrise. Built in Unreal Engine 5.9 with C++. Every model, texture, sound and the music are made by code in this repository.
 
 ![Skyward's title screen](docs/images/title.jpg)
